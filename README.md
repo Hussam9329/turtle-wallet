@@ -1,9 +1,9 @@
 # TurtleWallet
 
-A simple personal wallet as an installable web app (PWA): accounts (SuperQi, cash…), quick add in IQD/USD/EUR at your own market rate, SuperQi message reader, installments, and a monthly statement.
+محفظة شخصية بسيطة كتطبيق ويب ينّصب على الموبايل (PWA): حسابات (SuperQi، كاش…)، إضافة سريعة بالدينار أو الدولار أو اليورو بسعر السوق اللي تحدده، قراءة رسائل SuperQi، أقساط، وكشف شهري.
 
-Live: https://hussam9329.github.io/turtle-wallet/
+الرابط: https://hussam9329.github.io/turtle-wallet/
 
-All data is stored only in the browser on your device (localStorage). Nothing is sent to any server. Use **Me → Export** for a backup.
+كل البيانات محفوظة بس بالمتصفح على جهازك (localStorage)، وما ينرسل شي لأي سيرفر. للنسخة الاحتياطية: حسابي ← تصدير.
 
-On iPhone: open the link in Safari → Share → Add to Home Screen. The Home Screen app keeps its own storage, separate from Safari.
+على الآيفون: افتح الرابط بـ Safari ← Share ← Add to Home Screen. التطبيق اللي على الشاشة الرئيسية إله تخزين منفصل عن Safari.
